@@ -1,19 +1,19 @@
 {
-  "version": "1.0.3",
-  "notes": "Sales Director Lead Gen 1.0.3 — MCP server controls in Settings: choose exactly which actions an AI assistant may take over the local MCP server, with ready-made connection snippets for Claude Desktop and Claude Code. Everything in 1.0.2 included.",
-  "pub_date": "2026-12-04T14:52:04.818Z",
+  "version": "1.0.4",
+  "notes": "Sales Director Lead Gen 1.0.4 — Connect AI assistants over local HTTP (one click in Settings → MCP server), plus smarter AI interviews (instant plans for concrete offers, no more canned background questions, thinking-model tolerance) and lead-seller-aware crawl targeting with one-lead-per-company dedup. Includes everything in 1.0.2/1.0.3.",
+  "pub_date": "2026-12-10T13:28:03.317Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdTN4RDB3UzF2UEQwdkJaQysvMWN0NEoveFNOVnJhR1VMUWNjQnhGNXpDUFl1M2RNVHpPZElvQ3MyYzl4NVNhKyszdHVCWm1sUlFZaWNIVVptUXI1WGJPOEFlak1Da1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk0OTU2CWZpbGU6U2FsZXMgRGlyZWN0b3IgTGVhZCBHZW4uYXBwLnRhci5negl2ZXJzaW9uOjEuMC4zCnhLV3J6eGU2aXdjQUVzSFRFMHVVdVZDcDJWWHNFQ1RJSEExT2VIOCtVcGl1eWpLbzN0NVRTTU1TRWFHL2VaamlmdW9pekFuNmNCRml5bVlNaEdycUNRPT0K",
-      "url": "https://github.com/christopherstaats/leadgen_releases/releases/download/v1.0.3/Sales-Director-Lead-Gen_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdTN4RDB3UzF2UEp4YURaNWZSU05Ib2lEQmcydzZHTWh5ZndOVGU1YVd6V3BCK2pkY3Y4MlhhTk55OVZjTDFFMHAzUnAzTXdzSTFyVnNQOGI1Z29hclc4TTVCa2FUWGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA4NDU2CWZpbGU6U2FsZXMgRGlyZWN0b3IgTGVhZCBHZW4uYXBwLnRhci5negl2ZXJzaW9uOjEuMC40CmFZUWlZTFJKd2laZVJSeWhucGU3QVB6WFIzOUlhOXdVaU5tOHZEOVlqMk5namNSU3NBdzdndzU4TCtQSFgvMkh3anlMQ0pUVG1lb3N3bkE3K2pwakFBPT0K",
+      "url": "https://github.com/christopherstaats/leadgen_releases/releases/download/v1.0.4/Sales-Director-Lead-Gen_aarch64.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdTN4RDB3UzF2UEFNamEwSVlEYkpKZUlxWnZKbDdaTEdZZ2ozTUZENXhvSkp0WnNicnQxVWtNWFN3UWdjY3I3WTRjcWxEY1FTS3gzL1g4SzhLZGRUdmdyWkU5azJwVVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk1MDc4CWZpbGU6U2FsZXMgRGlyZWN0b3IgTGVhZCBHZW4uYXBwLnRhci5negl2ZXJzaW9uOjEuMC4zCmlSNlNodzdvNjlYNHM4dGdBMW9lSEpDdWJPRmtmWFc1M3pVVGUwbDgxQjlQQ0ZaK21rSlhpeWpuWVRQYkpBaVJmMzdTWFlTN2dRbzgzdDduNkprMUFBPT0K",
-      "url": "https://github.com/christopherstaats/leadgen_releases/releases/download/v1.0.3/Sales-Director-Lead-Gen_x64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdTN4RDB3UzF2UEVkOXpNMWtrOFovcmNrWk45MFA4NGNWUFoyRlhXWUdxaGNjb2hPUTEydmhxcDVZV1hLV2syTDdkbDNRUUJJTHg3bUdiYS9NOFBrYndvVXFTY1VROVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA4NjE1CWZpbGU6U2FsZXMgRGlyZWN0b3IgTGVhZCBHZW4uYXBwLnRhci5negl2ZXJzaW9uOjEuMC40CnR5YnVZOEpUVDFSWVhGeVZQcFhiMXhCNVVVYlZIbktRQndDeXRMbVFIRXMyczErMDY5QUwvaER3T2lUQm4yZGNVUy9JWjhVWTZUWVV0alBBWUZva0RnPT0K",
+      "url": "https://github.com/christopherstaats/leadgen_releases/releases/download/v1.0.4/Sales-Director-Lead-Gen_x64.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdTN4RDB3UzF2UEppTk1NNGQ2T1ZCWTJTU1BkR3RPN3E3TXdVU0tVK1lPc1crUG1XRlNlTURFcW9WL1c4ZGVicUFoS0dSUjM0M0p1aU1aREFIL1JaZzllWm9wb3VzTEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk1NzYxCWZpbGU6U2FsZXMgRGlyZWN0b3IgTGVhZCBHZW5fMS4wLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zCnFuVW5WVEZsclJrNEMzanJabVBHeFNYNEVUdUZ4SjVzYUdrbzhUM3dOcVU0MW5SME9NM0NpbGR3ZmNxN2lMOExiclR6MjlJY3VJL3RJdVh4OFlOTkFBPT0K",
-      "url": "https://github.com/christopherstaats/leadgen_releases/releases/download/v1.0.3/Sales.Director.Lead.Gen_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRdTN4RDB3UzF2UElvTGJrQVZyaVhUT3lGZ1RDZmIxUWx4TWF2UkxPb0h1V3pkbHVBcmZkaHRKakVWdEJERFdhdHRMVjVUNUZtbDN4b005bGR4bkpyRFU0aHU1ZW1VT1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTA5MTE4CWZpbGU6U2FsZXMgRGlyZWN0b3IgTGVhZCBHZW5fMS4wLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC40CnFRUTIzWDVUcGV0VWNLTEFPRUhiYWZzN1N3OGtWaWI4ZDJjMmdaME9lemM0aE5UY092Y0NXa1E1YVFIdmxLRk9kMTRNZSt3dHQ3aWxyS29kUHdHMEF3PT0K",
+      "url": "https://github.com/christopherstaats/leadgen_releases/releases/download/v1.0.4/Sales.Director.Lead.Gen_x64-setup.exe"
     }
   }
 }
